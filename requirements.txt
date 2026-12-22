@@ -1,0 +1,10 @@
+pandas>=3.0
+numpy
+scipy
+matplotlib
+plotly
+streamlit
+pytest
+nbformat
+nbclient
+ipykernel

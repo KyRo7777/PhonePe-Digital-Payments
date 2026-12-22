@@ -1,0 +1,15 @@
+test,guide,live,status
+rows aggregated_transaction,3671,3671,match
+rows aggregated_user,1224,1224,match
+rows aggregated_merchant,1178,1178,match
+rows map_transaction,26616,26616,match
+rows map_user,26622,26622,match
+rows map_merchant,24737,24737,match
+rows top_transaction,10200,10200,match
+rows top_user,10200,10200,match
+rows top_merchant,9732,9732,match
+"district sum = state total (state-quarters, counts)",1224,1224,match
+negative counts or amounts,0,0,match
+states with a gap between first and last quarter,0,0,match
+GeoJSON state names unmatched,0,0,match
+exact duplicate rows,0,0,match

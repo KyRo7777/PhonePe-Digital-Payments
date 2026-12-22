@@ -1,0 +1,122 @@
+table,item,guide,live,status
+aggregated_merchant,rows,1178,1178,match
+aggregated_merchant,columns,4,4,match
+aggregated_merchant,exact duplicate rows,0,0,match
+aggregated_merchant,state: non-null,1178,1178,match
+aggregated_merchant,state: unique,36,36,match
+aggregated_merchant,year: non-null,1178,1178,match
+aggregated_merchant,year: unique,9,9,match
+aggregated_merchant,quarter: non-null,1178,1178,match
+aggregated_merchant,quarter: unique,4,4,match
+aggregated_merchant,registered_count: non-null,1178,1178,match
+aggregated_merchant,registered_count: unique,1117,1117,match
+aggregated_transaction,rows,3671,3671,match
+aggregated_transaction,columns,5,5,match
+aggregated_transaction,exact duplicate rows,0,0,match
+aggregated_transaction,state: non-null,3671,3671,match
+aggregated_transaction,state: unique,36,36,match
+aggregated_transaction,year: non-null,3671,3671,match
+aggregated_transaction,year: unique,9,9,match
+aggregated_transaction,quarter: non-null,3671,3671,match
+aggregated_transaction,quarter: unique,4,4,match
+aggregated_transaction,transaction_type: non-null,3671,3671,match
+aggregated_transaction,transaction_type: unique,3,3,match
+aggregated_transaction,count: non-null,3671,3671,match
+aggregated_transaction,count: unique,3671,3671,match
+aggregated_user,rows,1224,1224,match
+aggregated_user,columns,4,4,match
+aggregated_user,exact duplicate rows,0,0,match
+aggregated_user,state: non-null,1224,1224,match
+aggregated_user,state: unique,36,36,match
+aggregated_user,year: non-null,1224,1224,match
+aggregated_user,year: unique,9,9,match
+aggregated_user,quarter: non-null,1224,1224,match
+aggregated_user,quarter: unique,4,4,match
+aggregated_user,registered_count: non-null,1224,1224,match
+aggregated_user,registered_count: unique,1224,1224,match
+map_merchant,rows,24737,24737,match
+map_merchant,columns,5,5,match
+map_merchant,exact duplicate rows,0,0,match
+map_merchant,state: non-null,24737,24737,match
+map_merchant,state: unique,36,36,match
+map_merchant,year: non-null,24737,24737,match
+map_merchant,year: unique,9,9,match
+map_merchant,quarter: non-null,24737,24737,match
+map_merchant,quarter: unique,4,4,match
+map_merchant,district: non-null,24737,24737,match
+map_merchant,district: unique,780,780,match
+map_merchant,registered_count: non-null,24737,24737,match
+map_merchant,registered_count: unique,17219,17219,match
+map_transaction,rows,26616,26616,match
+map_transaction,columns,6,6,match
+map_transaction,exact duplicate rows,0,0,match
+map_transaction,state: non-null,26616,26616,match
+map_transaction,state: unique,36,36,match
+map_transaction,year: non-null,26616,26616,match
+map_transaction,year: unique,9,9,match
+map_transaction,quarter: non-null,26616,26616,match
+map_transaction,quarter: unique,4,4,match
+map_transaction,district: non-null,26616,26616,match
+map_transaction,district: unique,780,780,match
+map_transaction,count: non-null,26616,26616,match
+map_transaction,count: unique,26506,26506,match
+map_transaction,amount: non-null,26616,26616,match
+map_transaction,amount: unique,26616,26616,match
+map_user,rows,26622,26622,match
+map_user,columns,5,5,match
+map_user,exact duplicate rows,0,0,match
+map_user,state: non-null,26622,26622,match
+map_user,state: unique,36,36,match
+map_user,year: non-null,26622,26622,match
+map_user,year: unique,9,9,match
+map_user,quarter: non-null,26622,26622,match
+map_user,quarter: unique,4,4,match
+map_user,district: non-null,26622,26622,match
+map_user,district: unique,780,780,match
+map_user,registered_count: non-null,26622,26622,match
+map_user,registered_count: unique,26011,26011,match
+top_merchant,rows,9732,9732,match
+top_merchant,columns,6,6,match
+top_merchant,exact duplicate rows,0,0,match
+top_merchant,state: non-null,9732,9732,match
+top_merchant,state: unique,36,36,match
+top_merchant,year: non-null,9732,9732,match
+top_merchant,year: unique,9,9,match
+top_merchant,quarter: non-null,9732,9732,match
+top_merchant,quarter: unique,4,4,match
+top_merchant,level: non-null,9732,9732,match
+top_merchant,level: unique,1,1,match
+top_merchant,entity: non-null,9732,9732,match
+top_merchant,entity: unique,498,498,match
+top_merchant,registered_count: non-null,9732,9732,match
+top_merchant,registered_count: unique,7451,7451,match
+top_transaction,rows,10200,10200,match
+top_transaction,columns,6,6,match
+top_transaction,exact duplicate rows,0,0,match
+top_transaction,state: non-null,10200,10200,match
+top_transaction,state: unique,36,36,match
+top_transaction,year: non-null,10200,10200,match
+top_transaction,year: unique,9,9,match
+top_transaction,quarter: non-null,10200,10200,match
+top_transaction,quarter: unique,4,4,match
+top_transaction,level: non-null,10200,10200,match
+top_transaction,level: unique,1,1,match
+top_transaction,entity: non-null,10200,10200,match
+top_transaction,entity: unique,396,396,match
+top_transaction,count: non-null,10200,10200,match
+top_transaction,count: unique,10187,10187,match
+top_user,rows,10200,10200,match
+top_user,columns,6,6,match
+top_user,exact duplicate rows,0,0,match
+top_user,state: non-null,10200,10200,match
+top_user,state: unique,36,36,match
+top_user,year: non-null,10200,10200,match
+top_user,year: unique,9,9,match
+top_user,quarter: non-null,10200,10200,match
+top_user,quarter: unique,4,4,match
+top_user,level: non-null,10200,10200,match
+top_user,level: unique,1,1,match
+top_user,entity: non-null,10200,10200,match
+top_user,entity: unique,324,324,match
+top_user,registered_count: non-null,10200,10200,match
+top_user,registered_count: unique,10113,10113,match
