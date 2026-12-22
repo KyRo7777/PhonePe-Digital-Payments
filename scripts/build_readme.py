@@ -128,6 +128,7 @@ flowchart LR
 * **DATA_PROFILE.md:** {int((pc.status == 'match').sum())} of {len(pc)} items (rows, columns, duplicates, non-null and unique counts per column) match the CSVs.
 * **Statistics (guide section 5B):** North-East test, quarterly ANOVA and ATV vs users-per-merchant Spearman reproduce; see the table.
 * **Independent calculation:** {int(ind.ok.sum())} of {len(ind)} headline numbers recomputed with the standard library only (csv and dicts, own rank and Mann-Whitney code) agree with the pandas results.
+* **Re-run on the final version:** a fresh clone of `main` (commit 91db145) was run end to end with `run_all.sh` on 2026-12-22: all 9 CSV checksums OK, 36 tests passed, independent check 41 of 41, guide checks 59 match / 3 close / 5 differ; the result files, images and README came out identical (only random ids and timestamps inside the notebook and the plotly html differ).
 * **SQL = pandas:** the 7 SQL queries (window functions, joins) give the same numbers as pandas.
 * **Data are byte-identical to the guide's copy:** the 9 CSVs rebuilt from the public PhonePe Pulse repo with the guide's own `flatten_pulse.py` match its files (SHA-256 in [data/SHA256SUMS](data/SHA256SUMS)).
 
